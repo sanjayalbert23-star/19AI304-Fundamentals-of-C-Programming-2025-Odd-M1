@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date : 11-12-2026
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -26,7 +26,28 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
+
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer Literal: %d\n", 10);
+    printf("Float Literal: %f\n", 3.14);
+    printf("Character Literal: %c\n", 'A');
+    printf("String Literal: %s\n", "Hello C");
+
+    printf("Size of Integer: %zu bytes\n", sizeof(10));
+    printf("Size of Float: %zu bytes\n", sizeof(3.14f));
+    printf("Size of Character: %zu byte\n", sizeof('A'));
+    printf("Size of String: %zu bytes\n", sizeof("Hello C"));
+
+    return 0;
+}
+```
 # Output:
+<img width="265" height="207" alt="image" src="https://github.com/user-attachments/assets/d7aa5a7e-0b3a-472a-8bf9-3ecc2c522c24" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -35,7 +56,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 11-12-2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -57,7 +78,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Value of PI = %f\n", PI);
+    printf("Number of Days = %d\n", DAYS);
+
+    return 0;
+}
+```
 # Output:
+<img width="247" height="52" alt="image" src="https://github.com/user-attachments/assets/e032ec30-395a-4018-ab77-f82050c5f6c6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,7 +104,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 11-12-2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -81,7 +119,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
+
+#include <stdio.h>
+
+int main()
+{
+    int age = 20;
+    float mark = 85.5;
+    double salary = 25000.75;
+    char grade = 'A';
+
+    printf("Integer Value = %d\n", age);
+    printf("Float Value = %f\n", mark);
+    printf("Double Value = %lf\n", salary);
+    printf("Character Value = %c\n", grade);
+
+    return 0;
+}
+```
 # Output:
+<img width="270" height="117" alt="image" src="https://github.com/user-attachments/assets/5ee8c846-66ec-4bc3-83e1-85dbdd5ec080" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +179,46 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder not possible\n");
+    }
+
+    printf("\nBitwise Operations\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << b);
+    printf("Right Shift = %d\n", a >> b);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
+```
 # Output:
+<img width="222" height="430" alt="image" src="https://github.com/user-attachments/assets/8c874457-dff1-4fba-af59-0c91c296533d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -129,7 +227,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date : 11-12-2026
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
@@ -165,7 +263,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit\n") :
+
+    ((ch >= 'A' && ch <= 'Z') ||
+     (ch >= 'a' && ch <= 'z')) ?
+
+        ((ch == 'a' || ch == 'e' || ch == 'i' ||
+          ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' ||
+          ch == 'O' || ch == 'U') ?
+          printf("Vowel\n") : printf("Consonant\n")) :
+
+        printf("Special Symbol\n");
+
+    return 0;
+}
+```
 # Output:
+<img width="186" height="47" alt="image" src="https://github.com/user-attachments/assets/6431f24b-8ce1-487b-b45f-cfcf5ad1eded" />
+<img width="186" height="67" alt="image" src="https://github.com/user-attachments/assets/39ac588d-bf50-41af-8283-4ecf4dd22d9a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
